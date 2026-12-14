@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a functional, visual, or build problem
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do **not** report security vulnerabilities here. Use **Security → Report a vulnerability**.
+        Never include real TOTP secrets, `otpauth://` URIs, backup files, or keystore material.
+
+  - type: input
+    id: version
+    attributes:
+      label: Tessera version
+      placeholder: "1.1.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - iOS
+        - Build / tooling
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Device and OS
+      placeholder: "Pixel 8 / Android 15, or iPhone 15 / iOS 18"
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Remove account names, secrets, and backup contents before attaching.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not included any real TOTP secret, otpauth URI, backup file, or keystore.
+          required: true
