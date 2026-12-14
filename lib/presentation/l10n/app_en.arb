@@ -1,0 +1,438 @@
+{
+  "@@locale": "en",
+  "appName": "Tessera",
+  "actionCancel": "Cancel",
+  "actionClose": "Close",
+  "actionClearSearch": "Clear search",
+  "actionSave": "Save",
+  "actionDelete": "Delete",
+  "actionDeletePermanently": "Delete permanently",
+  "actionEdit": "Edit",
+  "actionCopy": "Copy",
+  "actionShowPassword": "Show password",
+  "actionHidePassword": "Hide password",
+  "copyCodeDone": "Copied",
+  "actionOpenDetails": "Open details",
+  "actionMoveUp": "Move up",
+  "actionMoveDown": "Move down",
+  "reorderHandle": "Reorder {title}",
+  "@reorderHandle": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "appLockedSemantics": "Tessera is locked",
+  "cardSemantics": "{title} code: {digits}. Tap to open details",
+  "@cardSemantics": {
+    "placeholders": {
+      "title": {"type": "String"},
+      "digits": {"type": "String"}
+    }
+  },
+  "actionRetry": "Retry",
+  "actionBack": "Back",
+  "actionDone": "Done",
+  "actionContinue": "Continue",
+  "actionNotNow": "Not now",
+  "actionEnable": "Enable",
+  "actionSearch": "Search",
+  "actionSettings": "Settings",
+  "actionAddAccount": "Add account",
+  "actionUnlock": "Unlock",
+  "actionOpenSettings": "Open settings",
+  "actionSyncNow": "Sync now",
+  "actionChooseFile": "Choose file",
+  "actionChangeFile": "Change file",
+  "restoreStepFile": "File",
+  "restoreStepPassword": "Password",
+  "restoreStepImport": "Import",
+  "actionShare": "Share",
+  "actionSaveFile": "Save file",
+  "actionStart": "Start",
+  "actionVerify": "Verify",
+  "actionScanAgain": "Scan again",
+  "actionChange": "Change",
+  "actionClearData": "Erase all data",
+  "labelIssuer": "Issuer",
+  "labelAccountName": "Account name",
+  "labelAlgorithm": "Algorithm",
+  "labelDigits": "Digits",
+  "labelPeriod": "Period",
+  "labelT0": "T0",
+  "labelAddedAt": "Added",
+  "labelUpdatedAt": "Updated",
+  "labelVersion": "Version",
+  "labelPassword": "Password",
+  "labelConfirmPassword": "Confirm password",
+  "labelAccounts": "{count, plural, =0{No accounts} =1{1 account} other{{count} accounts}}",
+  "@labelAccounts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "labelSeconds": "{seconds}s",
+  "@labelSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "labelSkip": "Skip",
+  "labelSecondsRemaining": "{seconds} seconds remaining",
+  "@labelSecondsRemaining": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "configDigitsChip": "{count} digits",
+  "@configDigitsChip": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "labelOverwrite": "Overwrite",
+  "labelNever": "Never",
+  "copiedToClipboard": "Code copied",
+  "copiedToClipboardAutoClear": "Code copied · clipboard clears in 30s",
+  "codeUnavailable": "Unavailable",
+  "loading": "Loading…",
+  "unknownError": "Something went wrong",
+  "errorTitle": "Something went wrong",
+  "requiredField": "Required",
+  "passwordMinLength": "Use at least 8 characters",
+  "passwordMismatch": "Passwords do not match",
+  "searchResults": "Results: {count}",
+  "@searchResults": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchHint": "Search issuer or account",
+  "confirmDeleteTitle": "Delete account?",
+  "confirmDeleteBody": "This removes the account and its secret from this device. It cannot be undone.",
+  "errVaultLocked": "Unlock the app to continue",
+  "errDuplicateAccount": "An account with this issuer and name already exists",
+  "errDuplicateSecret": "This secret is already used by another account",
+  "errInvalidQr": "This QR code is not a valid TOTP account",
+  "errInvalidSecret": "The secret is not valid Base32",
+  "errInvalidDigits": "Digits must be 6, 7 or 8",
+  "errInvalidPeriod": "Period must be between 1 and 300 seconds",
+  "errInvalidT0": "T0 must be between 0 and 4102444800 seconds",
+  "errInvalidAlgorithm": "Unsupported algorithm",
+  "errInvalidLabel": "Issuer or account name is invalid",
+  "errLabelTooLong": "Issuer or account name is too long",
+  "errCameraDenied": "Camera access was denied",
+  "errCameraUnavailable": "Camera is unavailable",
+  "errSecureStorage": "Secure storage is unavailable on this device",
+  "errMasterKeyMissing": "The encryption key is missing",
+  "errMasterKeyMismatch": "The encryption key does not match this data",
+  "errCrypto": "Decryption failed",
+  "errBackupCorrupted": "The backup file is damaged",
+  "errBackupWrongPassword": "Wrong password, or the file is damaged",
+  "errBackupUnsupported": "This backup version is not supported",
+  "errBackupTooLarge": "The backup file is too large",
+  "errBackupContent": "The backup contains invalid account data",
+  "errBiometricUnavailable": "Biometric authentication is unavailable",
+  "errBiometricFailed": "Authentication failed",
+  "errBiometricLockedOut": "Too many attempts. Try again later",
+  "errBiometricNotEnrolled": "No fingerprint or face is enrolled",
+  "errBiometricCancelled": "Authentication cancelled",
+  "errBiometricUiUnavailable": "Device authentication is not available in this app session",
+  "errTimeSync": "Could not reach a time server",
+  "errAccountMissing": "This account no longer exists",
+  "errOtpUnavailable": "A code cannot be generated for the current time",
+  "errDatabase": "Local storage failed",
+  "errInvalidAccountData": "Account data is invalid",
+  "errDraftMissing": "The pending secret expired. Please start again",
+  "errBackupCancelled": "Cancelled",
+  "homeEmptyTitle": "No accounts yet",
+  "homeEmptyBody": "Add your first authenticator account by scanning a QR code or entering a setup key.",
+  "homeScanButton": "Scan QR code",
+  "homeRestoreFromBackup": "Restore from backup",
+  "homeManualButton": "Enter setup key",
+  "homeNoResults": "No accounts match your search",
+  "homeSortCustom": "Custom order",
+  "homeSortAlphabetical": "Alphabetical",
+  "homeSortTitle": "Sort accounts",
+  "homeReorderTitle": "Reorder accounts",
+  "homeReorderHint": "Drag the handles to change the order.",
+  "homeClockSuspect": "Device clock changed · using protected time",
+  "homeSyncSynced": "Time synced",
+  "homeSyncCached": "Cached time",
+  "homeSyncFailed": "Offline · using device time",
+  "homeSyncNever": "Time not synced",
+  "lockTitle": "Tessera is locked",
+  "lockSubtitle": "Unlock to view your verification codes.",
+  "lockUnlock": "Unlock",
+  "lockUseDeviceCredential": "Use device PIN",
+  "lockBiometricFallbackNotice": "Biometrics are unavailable. Device PIN unlock has been restored.",
+  "lockAuthenticating": "Authenticating…",
+  "lockFailed": "Could not verify your identity",
+  "lockPrivacyNote": "Secrets stay on this device",
+  "setupTitle": "Protect your codes",
+  "setupBody": "Tessera keeps every account encrypted on this device. Add a lock so nobody can open the app and read your codes.",
+  "setupEnable": "Enable app lock",
+  "setupFeatureLocal": "Offline and local-only",
+  "setupFeatureBiometric": "Fingerprint or face unlock",
+  "setupFeatureBackup": "Encrypted backups with your own password",
+  "setupNoAuthTitle": "No device authentication",
+  "setupNoAuthBody": "Set up a fingerprint, face, or screen lock in your device settings, then return here to enable the app lock.",
+  "detailsTitle": "Account details",
+  "detailsCopyCode": "Copy code",
+  "detailsDeleteTitle": "Delete this account?",
+  "detailsDeleteBody": "This account and its secret will be permanently removed from this device.",
+  "editTitle": "Edit account",
+  "editSecretOptional": "New setup key (optional)",
+  "editSecretHelper": "Leave empty to keep the current secret.",
+  "editShowSecret": "Show secret",
+  "editHideSecret": "Hide secret",
+  "editReplaceWarning": "Replacing the secret immediately invalidates the old one for this account.",
+  "editReplaceConfirmTitle": "Replace this account's secret?",
+  "editReplaceConfirmBody": "This immediately replaces the setup key for {account}.",
+  "@editReplaceConfirmBody": {
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "editReplaceConfirmCodeLabel": "New code from this key",
+  "editReplaceConfirmWarning": "The old key stops working at once. If you cancel, nothing changes.",
+  "editReplaceConfirmAction": "Replace key",
+  "addTitle": "Add account",
+  "addManualTitle": "Enter setup key",
+  "addManualSubtitle": "Type the Base32 setup key by hand",
+  "addPasteLinkTitle": "Paste setup link",
+  "addPasteLinkSubtitle": "Import an otpauth:// link copied from a service",
+  "addPasteLinkHint": "otpauth://totp/...",
+  "addPasteLinkHelper": "The link is parsed on this device and never sent anywhere. It contains your setup key.",
+  "addPasteLinkEmpty": "Paste a setup link first",
+  "addT0Helper": "Unix time origin in seconds; 0 is the standard value.",
+  "addScanTitle": "Scan QR code",
+  "addScanHint": "Point the camera at the QR code shown by the service you are adding.",
+  "addScanAgain": "Scan again",
+  "addTorchOn": "Turn on flashlight",
+  "addTorchOff": "Turn off flashlight",
+  "addGallery": "Choose from gallery",
+  "addPreviewTitle": "Review account",
+  "addSaveAccount": "Add account",
+  "addIssuerHint": "e.g. Microsoft",
+  "addAccountHint": "e.g. alice@example.com",
+  "addSecretHint": "Base32 setup key",
+  "addSecretHelper": "Spaces and dashes are ignored. The key is stored encrypted.",
+  "addAdvanced": "Advanced options",
+  "addPreviewCode": "Live preview",
+  "addPreviewUnavailable": "Preview unavailable at the current time",
+  "addIssuerConflict": "The QR label issuer differs from the issuer parameter. Using the parameter value.",
+  "addInvalidIssuer": "Issuer is too long or contains control characters",
+  "addInvalidAccount": "Account name is too long or contains control characters",
+  "addCameraPermissionTitle": "Camera permission needed",
+  "addCameraPermissionBody": "Tessera needs camera access only to scan QR codes. You can allow it in your device settings.",
+  "addDuplicateTitle": "Account already added",
+  "addDuplicateBody": "An account with the same issuer and name exists. Edit the existing account instead.",
+  "addScanFromGalleryFailed": "No QR code was found in that image",
+  "settingsTitle": "Settings",
+  "settingsSecurity": "Security",
+  "settingsAppLock": "App lock",
+  "settingsAppLockSubtitle": "Ask for authentication when opening Tessera",
+  "settingsBiometricOnly": "Biometrics only",
+  "settingsBiometricOnlySubtitle": "Do not allow the device PIN as a fallback",
+  "settingsBiometricOnlyUnavailable": "Set up a fingerprint or face in device settings first",
+  "settingsBiometricOnlyWarning": "If biometrics become unavailable, Tessera restores device PIN unlock to avoid locking you out",
+  "settingsAutoLock": "Lock after leaving the app",
+  "settingsAutoLockImmediate": "Immediately",
+  "settingsAutoLock30s": "After 30 seconds",
+  "settingsAutoLock1m": "After 1 minute",
+  "settingsAutoLock5m": "After 5 minutes",
+  "settingsAutoLockNever": "Never",
+  "settingsScreenProtection": "Block screenshots",
+  "settingsScreenProtectionSubtitle": "Prevents screenshots and recents previews",
+  "settingsScreenProtectionUnavailable": "Not supported on this device",
+  "settingsScreenProtectionIos": "Protect screen",
+  "settingsScreenProtectionSubtitleIos": "Hides codes in the task switcher and screen recordings. iOS does not let apps block screenshots.",
+  "settingsClipboardClear": "Clear clipboard",
+  "settingsClipboardClearSubtitle": "Clear a copied code after 30 seconds",
+  "settingsAppearance": "Appearance",
+  "settingsTheme": "Theme",
+  "settingsThemeSystem": "System",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsLanguage": "Language",
+  "settingsLanguageSystem": "System",
+  "settingsLanguageEnglish": "English",
+  "settingsLanguageChinese": "中文",
+  "settingsData": "Data",
+  "settingsBackup": "Create encrypted backup",
+  "settingsBackupSubtitle": "Protect every account with a password",
+  "settingsRestore": "Restore backup",
+  "settingsRestoreSubtitle": "Import accounts from a Tessera backup",
+  "settingsTime": "Time",
+  "settingsTimeSync": "Time synchronization",
+  "settingsTimeOffset": "Offset: {milliseconds} ms",
+  "@settingsTimeOffset": {
+    "placeholders": {
+      "milliseconds": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsTimeLastSync": "Last sync: {time}",
+  "@settingsTimeLastSync": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTimeServer": "Server: {server}",
+  "@settingsTimeServer": {
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTimeNever": "Never synced",
+  "settingsTimeSynced": "Synced",
+  "settingsTimeCached": "Using cached offset",
+  "settingsTimeFailed": "Last sync failed",
+  "settingsClockSuspect": "The device clock changed unexpectedly. Tessera is using its own monotonic time.",
+  "settingsSyncing": "Syncing…",
+  "settingsAbout": "About",
+  "settingsPrivacy": "Privacy",
+  "settingsPrivacyBody": "Tessera has no accounts, no servers, no analytics, and no network calls for codes. Everything stays on this device.",
+  "settingsLicenses": "Open source licenses",
+  "settingsClearData": "Erase all data",
+  "settingsClearDataSubtitle": "Delete accounts and the encryption key",
+  "settingsClearDataTitle": "Erase everything?",
+  "settingsClearDataBody": "All accounts, secrets, and the master key will be deleted from this device. This cannot be undone. Make sure you have a backup.",
+  "settingsClearDataConfirm": "Erase permanently",
+  "settingsDangerZone": "Danger zone",
+  "settingsCleared": "All local data was erased",
+  "settingsBiometricEnableTitle": "Authenticate to continue",
+  "settingsBiometricEnableBody": "Confirm your identity before changing app lock settings.",
+  "settingsLockDisableTitle": "Turn off app lock?",
+  "settingsLockDisableBody": "Anyone with this unlocked device will be able to open Tessera and read your codes.",
+  "settingsNoAuthWarning": "Set up device authentication before enabling the app lock.",
+  "backupTitle": "Encrypted backup",
+  "backupIntro": "Create a single file containing every account. It is encrypted with Argon2id and AES-256-GCM using the password you choose.",
+  "backupPassword": "Backup password",
+  "backupPasswordConfirm": "Confirm password",
+  "backupPasswordHelper": "At least 8 characters. Tessera cannot recover this password.",
+  "backupNoAccounts": "Add an account before creating a backup",
+  "backupCreate": "Create backup",
+  "backupProgress": "Encrypting accounts…",
+  "backupReady": "Backup ready",
+  "backupSave": "Save backup file",
+  "backupSaved": "Backup saved",
+  "backupCancelled": "Save cancelled",
+  "backupFailed": "Backup could not be created",
+  "backupSecurityNote": "The file contains your secrets, encrypted. Keep it somewhere safe and remember the password.",
+  "backupStepPassword": "Password",
+  "backupStepReady": "Ready",
+  "backupStepSave": "Save",
+  "backupChangePassword": "Change password",
+  "backupShareFailed": "Could not open the share sheet",
+  "backupStrengthWeak": "Weak password",
+  "backupStrengthGood": "Reasonable password",
+  "backupStrengthStrong": "Strong password",
+  "restoreTitle": "Restore backup",
+  "restoreIntro": "Choose a Tessera backup file. Nothing is imported until you enter its password and confirm.",
+  "restorePick": "Choose backup file",
+  "restorePasswordTitle": "Enter backup password",
+  "restoreVerify": "Verify",
+  "restorePreviewTitle": "Review restore",
+  "restoreCreatedAt": "Created: {date}",
+  "@restoreCreatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "restoreAccountCount": "{count, plural, =1{1 account} other{{count} accounts}}",
+  "@restoreAccountCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "restoreDuplicates": "{count, plural, =0{No duplicates} =1{1 duplicate} other{{count} duplicates}}",
+  "@restoreDuplicates": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "restoreSkipSubtitle": "Keep the accounts already on this device",
+  "restoreOverwriteSubtitle": "Replace matching accounts with backup data",
+  "restoreOverwriteConfirmTitle": "Overwrite existing accounts?",
+  "restoreOverwriteConfirmBody": "This adds {added} new accounts and replaces {overwritten} existing ones. Replaced secrets cannot be recovered.",
+  "@restoreOverwriteConfirmBody": {
+    "placeholders": {
+      "added": {
+        "type": "int"
+      },
+      "overwritten": {
+        "type": "int"
+      }
+    }
+  },
+  "restoreOverwriteConfirmAction": "Overwrite",
+  "restoreStart": "Restore accounts",
+  "restoreProgress": "Decrypting and importing…",
+  "restoreSuccess": "{added} added · {updated} replaced · {skipped} skipped",
+  "@restoreSuccess": {
+    "placeholders": {
+      "added": {
+        "type": "int"
+      },
+      "updated": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "restoreFailed": "Restore failed. No changes were saved.",
+  "restoreFileTooLarge": "This file is too large to be a Tessera backup",
+  "restoreCorrupted": "This file is damaged or is not a Tessera backup",
+  "restoreWrongPassword": "Wrong password",
+  "restoreUnsupported": "This backup was created by a newer version",
+  "restoreInvalid": "The backup contains invalid accounts",
+  "restoreNoFile": "No file selected",
+  "restoreDone": "Restore complete",
+  "aboutTitle": "About Tessera",
+  "aboutBody": "A standalone, offline TOTP authenticator. No account, no cloud, no telemetry. Your secrets are encrypted with a key held by the device keystore.",
+  "aboutPrivacy": "Privacy",
+  "aboutPrivacyBody": "Tessera never sends account data or secrets over the network. The only optional network use is time synchronization, which exchanges timestamps with public NTP servers.",
+  "aboutLicenses": "Open source licenses",
+  "aboutRfc": "TOTP follows RFC 6238 and HOTP follows RFC 4226.",
+  "lockNow": "Lock now",
+  "settingsTimeSyncSubtitle": "Uses NTP when online; codes always work offline",
+  "restoreStrategy": "If an account already exists",
+  "labelCode": "Verification code",
+  "addPreviewDoneEditing": "Done editing",
+  "addPreviewDefaultConfig": "Standard: SHA1 · 6 digits · 30s",
+  "addPreviewDiscardTitle": "Discard changes?",
+  "addPreviewDiscardBody": "Your edits to this account have not been saved.",
+  "actionKeepEditing": "Keep editing",
+  "actionDiscard": "Discard",
+  "addPreviewEdit": "Edit details",
+  "actionLockNow": "Lock now",
+  "accountAdded": "Account added",
+  "accountUpdated": "Account updated",
+  "moreActions": "More actions"
+}
