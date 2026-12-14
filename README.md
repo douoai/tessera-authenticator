@@ -1,5 +1,8 @@
 # Tessera
 
+[![CI](https://github.com/douoai/tessera-authenticator/actions/workflows/ci.yml/badge.svg)](https://github.com/douoai/tessera-authenticator/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 Tessera 是一个**完全本地、离线、无账号**的 Android / iOS TOTP 验证器。它只做一件事：把
 `otpauth://totp` 密钥安全地保存在设备上，并持续生成正确的动态验证码。
 
@@ -8,9 +11,8 @@ Tessera 是一个**完全本地、离线、无账号**的 Android / iOS TOTP 验
 - 平台：Android（minSdk 26 / targetSdk 36 / compileSdk 37）、iOS 15.0+
 - 技术栈：Flutter 3.47.9、Dart 3.13.7、BLoC、Drift、AES-256-GCM、Argon2id
 
-> `ios/` 工程已包含在仓库中，但本机没有 Xcode、iOS SDK 与 Apple 签名身份，因此 iOS 版本
-> **尚未编译、未签名、未在模拟器或真机运行**。构建步骤见
-> [docs/IOS.md](docs/IOS.md)。
+> `ios/` 工程已包含在仓库中，但尚未在 Xcode 下编译、签名或在模拟器/真机运行。
+> 构建步骤见 [docs/IOS.md](docs/IOS.md)。
 
 ## 功能
 
@@ -38,14 +40,11 @@ Tessera 是一个**完全本地、离线、无账号**的 Android / iOS TOTP 验
 
 ## 快速开始
 
-环境要求：macOS、JDK 21、Android SDK（platform 36/37 与 build-tools 36/37）、Flutter
-3.47.9。本机 Flutter 安装在 `~/development/flutter`。iOS 构建额外需要 Xcode 26+ 与
-CocoaPods（本仓库使用 Swift Package Manager，实际不需要 Podfile）。
+环境要求：Flutter 3.47.9、JDK 21、Android SDK（platform 36/37 与 build-tools 36/37）。
+请确保 `flutter` 在 `PATH` 中，并已设置 `ANDROID_HOME`。iOS 构建额外需要 Xcode 26+；
+本仓库使用 Swift Package Manager，不需要 CocoaPods。
 
 ```bash
-export ANDROID_HOME=/opt/homebrew/share/android-commandlinetools
-export PATH="$HOME/development/flutter/bin:$ANDROID_HOME/platform-tools:$PATH"
-
 flutter pub get
 flutter gen-l10n
 flutter analyze
@@ -102,10 +101,10 @@ tool/           图标生成等开发脚本
 
 ## 验证状态
 
-已在本机 Android 模拟器（`emulator-5554`，Android 14 / API 34 / arm64）与 release 构建
-上验证。**没有物理 Android 设备，也没有 Xcode / iOS 工具链**，因此真机生物识别、真实
-相机扫码与 iOS 编译均未验证；模拟器结果不会被表述为真机结果。iOS 工程完成了静态配置与
-Swift 语法检查，但尚未生成可安装的 `.app` / `.ipa`。详见 `docs/PROGRESS.md`。
+已在 Android 模拟器（`emulator-5554`，Android 14 / API 34 / arm64）与 release 构建上
+验证。维护环境**没有物理 Android 设备，也没有 Xcode / iOS 工具链**，因此真机生物识别、
+真实相机扫码与 iOS 编译均未验证；模拟器结果不会被表述为真机结果。iOS 工程完成了静态
+配置与 Swift 语法检查，但尚未生成可安装的 `.app` / `.ipa`。详见 `docs/PROGRESS.md`。
 
 ## 许可证
 
